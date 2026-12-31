@@ -72,7 +72,7 @@ def build_parser() -> argparse.ArgumentParser:
 
     # ---- graph ----
     graph = sub.add_parser("graph", help="Build a segmentation graph from one or more report JSON files")
-    graph.add_argument("reports", nargs="+", help="Report JSON file(s) — merge several footholds into one graph")
+    graph.add_argument("reports", nargs="+", help="Report JSON file(s) - merge several footholds into one graph")
     graph.add_argument(
         "-f", "--format", choices=["ascii", "mermaid", "dot", "paths"], default="ascii", help="Output format"
     )

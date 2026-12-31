@@ -1,4 +1,4 @@
-"""Engagement reporting — JSON (machine) and Markdown (human)."""
+"""Engagement reporting - JSON (machine) and Markdown (human)."""
 
 from __future__ import annotations
 
@@ -237,7 +237,7 @@ _HTML_TEMPLATE = """<!doctype html>
 </style></head>
 <body>
 <header>
- <h1>WiFiLeverage — {engagement}</h1>
+ <h1>WiFiLeverage - {engagement}</h1>
  <div class="muted">{mode} mode · interface {iface} · generated {generated}</div>
 </header>
 <main>

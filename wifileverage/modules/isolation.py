@@ -1,7 +1,7 @@
 """Station (client) isolation assessment.
 
 Many access points offer "client isolation" / "AP isolation" so that two
-devices associated to the *same* SSID cannot talk to each other — important
+devices associated to the *same* SSID cannot talk to each other - important
 for guest and public Wi-Fi. This module tests that control directly: from the
 current foothold it looks for peer stations on the same subnet (via the ARP
 cache and a bounded sweep) and probes whether they are reachable.
