@@ -1,4 +1,4 @@
-"""Cross-segment reachability assessment — the core of the toolkit.
+"""Cross-segment reachability assessment - the core of the toolkit.
 
 Segmentation is a control: a guest SSID is supposed to be walled off from the
 corporate VLAN, an IoT network from the workstations, one tenant from another.
@@ -100,7 +100,7 @@ class Reachability(Module):
         targets: List[str] = []
         for cidr in probe_cidrs:
             net = netaddr.parse_network(cidr)
-            # Skip the segment we're already on — we want *cross*-segment reach.
+            # Skip the segment we're already on - we want *cross*-segment reach.
             if current_net is not None and net.overlaps(current_net):
                 continue
             for host in netaddr.hosts(net, limit=ctx.host_limit):

@@ -1,4 +1,4 @@
-"""Compare two WiFiLeverage reports — what changed in the segmentation.
+"""Compare two WiFiLeverage reports - what changed in the segmentation.
 
 Baseline an engagement, run it again after remediation (or next quarter), and
 this tells you which reachable paths are *new* (regressions), which closed

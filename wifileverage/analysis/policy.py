@@ -1,4 +1,4 @@
-"""Segmentation policy matrix — observed reality vs. intended isolation.
+"""Segmentation policy matrix - observed reality vs. intended isolation.
 
 You declare the isolation you *intend* in the scope (named zones, and a
 ``policy.allow`` list of the cross-zone flows that are permitted). This engine
@@ -12,10 +12,10 @@ takes the reachability WiFiLeverage actually observed and renders a matrix:
 
 where each cell is one of:
 
-* ``self``      — same zone (not evaluated)
-* ``ok``        — reachable **and** permitted by policy, or correctly isolated
-* ``!!``        — VIOLATION: reachable but policy says it should be isolated
-* ``-``         — untested (no observation either way)
+* ``self`` - same zone (not evaluated)
+* ``ok`` - reachable **and** permitted by policy, or correctly isolated
+* ``!!`` - VIOLATION: reachable but policy says it should be isolated
+* ``-`` - untested (no observation either way)
 
 The violations are the product: concrete, reportable proof that a segmentation
 control is not holding, mapped back to the policy the client signed off on.

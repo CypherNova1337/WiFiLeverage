@@ -84,7 +84,7 @@ class WirelessRecon(Module):
         for line in res.stdout.splitlines():
             if not line.strip():
                 continue
-            # nmcli -t escapes ':' inside the BSSID as '\:' — split on unescaped ':'.
+            # nmcli -t escapes ':' inside the BSSID as '\:' - split on unescaped ':'.
             fields = re.split(r"(?<!\\):", line)
             fields = [f.replace("\\:", ":") for f in fields]
             if len(fields) < 6:

@@ -1,4 +1,4 @@
-"""Optional engagement scope — keeps a run inside its targets.
+"""Optional engagement scope - keeps a run inside its targets.
 
 Scope is a convenience, not a gate: WiFiLeverage runs fine without one. When
 you *do* supply a scope file (``-S scope.yaml``) or inline include/exclude

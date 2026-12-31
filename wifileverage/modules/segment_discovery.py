@@ -5,7 +5,7 @@ neighbours using ``ip``. This establishes *where you are* before any
 cross-segment reachability testing: the subnet you were handed by DHCP, the
 gateway that fronts it, and the neighbours already in the ARP cache.
 
-All of this is local host introspection — no traffic is generated.
+All of this is local host introspection - no traffic is generated.
 """
 
 from __future__ import annotations

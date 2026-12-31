@@ -3,7 +3,7 @@
 The graph models security *zones* as nodes and observed *reachability* as
 directed edges (A -> B means: from a foothold in zone A, a host in zone B was
 reachable). A single run from one foothold produces the edges leaving that
-foothold's zone; merging the JSON of several runs — one per foothold — yields
+foothold's zone; merging the JSON of several runs - one per foothold - yields
 the full picture, and that is where the interesting result lives:
 
     guest ──▶ dmz ──▶ corp
@@ -13,7 +13,7 @@ No single run proves guest can reach corp, but chaining the edges does. The
 multi-hop pivots an attacker could use to cross boundaries that look isolated
 one hop at a time.
 
-Pure data-structure code — no network, no I/O — so it is fully unit-testable
+Pure data-structure code - no network, no I/O - so it is fully unit-testable
 and deterministic.
 """
 
